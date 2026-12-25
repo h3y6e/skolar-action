@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: h3y6e/skolar-action@v1.0.0
+      - uses: h3y6e/skolar-action@v1.0.1
         id: skolar
 
       - name: Enable auto-merge
